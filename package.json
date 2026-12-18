@@ -1,0 +1,22 @@
+{
+  "name": "luadhan",
+  "version": "1.0.0",
+  "private": true,
+  "description": "اللؤذن — Al Luadhan community Islamic center: Arabic-first RTL site with calculated prayer times, programmes, classes, charity and a self-contained Express + Mongoose API.",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js",
+    "seed": "node server/seed.js",
+    "serve:static": "python3 -m http.server 8080"
+  },
+  "engines": { "node": ">=20" },
+  "keywords": ["islamic-center", "arabic", "rtl", "prayer-times", "express", "mongoose"],
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mongoose": "^8.6.0"
+  }
+}
