@@ -113,7 +113,7 @@
   /* Re-observes nodes that a page rendered after load (cards, tables). */
   function refresh() {
     if (reduced || !revealObserver) { revealAll(); return; }
-    document.querySelectorAll('.reveal:not(.is-in)').forEach(function (el) { revealObserver.observe(el); });
+    document.querySelectorAll('.reveal:not(.is-in), [data-count], [data-progress]').forEach(function (el) { revealObserver.observe(el); });
   }
 
   window.Motion = { init: function () { initReveal(); initHeader(); initStar(); initSmoothAnchors(); }, refresh: refresh, reduced: reduced };
