@@ -23,10 +23,10 @@
     },
 
     stats: [
-      { value: 28, suffixAr: 'عامًا', suffixEn: 'yrs', labelAr: 'عامًا من الخدمة', labelEn: 'years of service' },
-      { value: 1240, suffixAr: 'طالب', suffixEn: 'students', labelAr: 'طالبًا في الحلقات', labelEn: 'students in circles' },
-      { value: 42, suffixAr: 'حلقة', suffixEn: 'circles', labelAr: 'حلقة أسبوعية', labelEn: 'weekly circles' },
-      { value: 16, suffixAr: 'عالمًا', suffixEn: 'scholars', labelAr: 'عالمًا ومدرّسًا', labelEn: 'scholars and teachers' }
+      { value: 28, labelAr: 'عامًا من الخدمة', labelEn: 'years of service' },
+      { value: 1240, labelAr: 'طالبًا في الحلقات', labelEn: 'students in circles' },
+      { value: 42, labelAr: 'حلقة أسبوعية', labelEn: 'weekly circles' },
+      { value: 16, labelAr: 'عالمًا ومدرّسًا', labelEn: 'scholars and teachers' }
     ],
 
     programmes: [
