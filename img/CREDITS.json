@@ -1,0 +1,61 @@
+{
+  "note": "Every photograph on this site comes from Pexels and is free for commercial use under the Pexels licence (https://www.pexels.com/license/). Files were downloaded and re-encoded locally to WebP; nothing is hotlinked. Photographer credit is kept here and shown in the site footer as a credits link.",
+  "images": [
+    {
+      "file": "img/hero-hall-1600.webp (also 1100 / 700 / 800.jpg)",
+      "subject": "Ornate prayer hall with arches and Islamic patterns",
+      "source_page": "https://www.pexels.com/photo/elegant-interior-of-ornate-prayer-hall-29736545/",
+      "photographer": "Mirza Muneeb",
+      "licence": "Pexels licence, free for commercial use"
+    },
+    {
+      "file": "img/about-hall-1000.webp (also 700 / 460 / 800.jpg)",
+      "subject": "Hallway inside a grand mosque",
+      "source_page": "https://www.pexels.com/photo/peaceful-interior-of-a-grand-mosque-hallway-33451754/",
+      "photographer": "Ebahir",
+      "licence": "Pexels licence, free for commercial use"
+    },
+    {
+      "file": "img/mosque-prayer-1000.webp (also 700 / 460 / 800.jpg)",
+      "subject": "Worshippers inside a historic mosque at prayer",
+      "source_page": "https://www.pexels.com/photo/serene-interior-of-historical-mosque-in-prayer-39625125/",
+      "photographer": "Ebahir",
+      "licence": "Pexels licence, free for commercial use"
+    },
+    {
+      "file": "img/quran-stand-900.webp (also 600 / 420 / 800.jpg)",
+      "subject": "Open Qur'an on a wooden stand inside a mosque",
+      "source_page": "https://www.pexels.com/photo/open-quran-on-wooden-stand-in-mosque-interior-34993384/",
+      "photographer": "Muhtelifane",
+      "licence": "Pexels licence, free for commercial use"
+    },
+    {
+      "file": "img/students-900.webp (also 600 / 420 / 800.jpg)",
+      "subject": "Children reading together",
+      "source_page": "https://www.pexels.com/photo/three-girls-reading-a-book-8926642/",
+      "photographer": "Thirdman",
+      "licence": "Pexels licence, free for commercial use"
+    },
+    {
+      "file": "img/children-reading-900.webp (also 600 / 420 / 800.jpg)",
+      "subject": "Children and an adult reading books together",
+      "source_page": "https://www.pexels.com/photo/children-and-man-reading-books-together-8466778/",
+      "photographer": "Anastasia Shuraeva",
+      "licence": "Pexels licence, free for commercial use"
+    },
+    {
+      "file": "img/food-basket-900.webp (also 600 / 420 / 800.jpg)",
+      "subject": "Volunteers preparing food parcels",
+      "source_page": "https://www.pexels.com/photo/people-preparing-food-rations-in-the-box-6590928/",
+      "photographer": "cottonbro studio",
+      "licence": "Pexels licence, free for commercial use"
+    },
+    {
+      "file": "img/volunteers-900.webp (also 600 / 420 / 800.jpg)",
+      "subject": "Two volunteers packing charity goods",
+      "source_page": "https://www.pexels.com/photo/two-volunteers-packing-the-charity-goods-6590929/",
+      "photographer": "cottonbro studio",
+      "licence": "Pexels licence, free for commercial use"
+    }
+  ]
+}

@@ -412,12 +412,21 @@
     }).join('');
   }
 
+  var PROJECT_PHOTOS = { 'student-sponsor': 'students', 'hall-restore': 'about-hall', 'food-basket': 'food-basket' };
+  var PROJECT_ALT = {
+    'student-sponsor': { ar: 'أطفال يقرأون كتبًا في حلقة تعليمية', en: 'Children reading books together in a study circle' },
+    'hall-restore': { ar: 'قاعة المسجد وأعمدتها قبل الترميم', en: 'The mosque hall and its columns' },
+    'food-basket': { ar: 'متطوعون يجهزون سلال الغذاء', en: 'Volunteers packing food baskets' }
+  };
+
   function renderProjects() {
     var wrap = $('[data-projects]');
     if (!wrap || !store.content) return;
     wrap.innerHTML = store.content.projects.map(function (p, i) {
       var pct = Math.min(100, Math.round((p.raised / p.goal) * 100));
+      var photo = PROJECT_PHOTOS[p.slug];
       return '<article class="card reveal" data-delay="' + (i % 3) + '">' +
+        (photo ? '<picture class="project__photo"><source type="image/webp" srcset="img/' + photo + '-420.webp 420w, img/' + photo + '-600.webp 600w, img/' + photo + '-900.webp 900w" sizes="(max-width: 620px) 92vw, 360px"><img src="img/' + photo + '-800.jpg" alt="' + esc(I.lang === 'ar' ? PROJECT_ALT[p.slug].ar : PROJECT_ALT[p.slug].en) + '" width="800" height="533" loading="lazy" decoding="async"></picture>' : '') +
         '<div class="project">' +
           '<div class="project__top"><h3 class="h3">' + esc(I.lang === 'ar' ? p.titleAr : p.titleEn) + '</h3>' +
           '<span class="tag">' + pct + '%</span></div>' +

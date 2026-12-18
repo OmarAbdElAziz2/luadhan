@@ -577,3 +577,32 @@ select { appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmln
   .month-table table { min-width: 440px; }
   .month-table th, .month-table td { padding: 10px 8px; font-size: .82rem; }
 }
+
+/* --- photography --- */
+.arch__photo { position: absolute; inset: 0; z-index: 0; }
+.arch__photo img { width: 100%; height: 100%; object-fit: cover; opacity: .9; }
+.arch__photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,30,23,.15) 0%, rgba(5,30,23,.05) 40%, rgba(5,30,23,.82) 100%); }
+.arch__orn { position: absolute; top: 9%; left: 50%; transform: translateX(-50%); width: 46px; height: 46px; color: var(--gold-300); z-index: 2; opacity: .95; }
+.arch__orn svg { width: 100%; height: 100%; }
+.arch__inner { justify-content: flex-end; }
+.countdown { position: relative; z-index: 2; }
+.about__frame picture { position: absolute; inset: 0; }
+.about__frame img { width: 100%; height: 100%; object-fit: cover; }
+.about__frame::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 45%, rgba(5,30,23,.55)); }
+.about__frame { position: relative; }
+.about__badge { z-index: 3; }
+.map-photo { display: block; position: relative; }
+.map-photo img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+.map-photo__cap { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 16px; background: var(--em-950); color: var(--cream); flex-wrap: wrap; }
+.map-photo__cap p { font-weight: 600; font-size: .92rem; }
+.project__photo { display: block; margin: -26px -26px 18px; }
+.project__photo img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block; }
+@media (max-width: 620px) {
+  .project__photo { margin: -20px -20px 16px; }
+  body { font-size: 16px; }
+  .lang button { min-height: 40px; padding: 0 14px; }
+  .footer__social a { width: 44px; height: 44px; }
+  .filters button { min-height: 44px; }
+  .trow { padding: 16px 14px; }
+  .prog__meta span { font-size: .82rem; }
+}

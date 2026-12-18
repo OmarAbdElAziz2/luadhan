@@ -21,13 +21,11 @@ HOME = f"""
       <div class="hero__visual">
         <div class="arch">
           <div class="arch__inner">
-            <div class="star-stage">
-              <div class="star3d">
-                <div class="star3d__layer">{I['khatim']}</div>
-                <div class="star3d__layer">{I['khatim']}</div>
-                <div class="star3d__layer">{I['khatim']}</div>
-              </div>
-            </div>
+            <picture class="arch__photo">
+              <source type="image/webp" srcset="img/hero-hall-700.webp 700w, img/hero-hall-1100.webp 1100w, img/hero-hall-1600.webp 1600w" sizes="(max-width: 620px) 86vw, 380px">
+              <img src="img/hero-hall-800.jpg" alt="قاعة الصلاة في مسجد بأقواس ونقوش إسلامية" data-en-alt="The prayer hall of a mosque, with arches and Islamic patterns" width="800" height="1000" fetchpriority="high" decoding="async">
+            </picture>
+            <span class="arch__orn" aria-hidden="true">{I['khatim']}</span>
             <div class="countdown">
               <span class="countdown__label" data-en="Next prayer">الصلاة القادمة</span>
               <span class="countdown__value" data-next-countdown>--:--:--</span>
@@ -72,8 +70,10 @@ HOME = f"""
       </div>
       <div class="about__media reveal" data-delay="1">
         <div class="about__frame">
-          <div class="pattern-bg"></div>
-          <span class="orn geo">{I['star8']}</span>
+          <picture>
+            <source type="image/webp" srcset="img/about-hall-460.webp 460w, img/about-hall-700.webp 700w, img/about-hall-1000.webp 1000w" sizes="(max-width: 820px) 90vw, 460px">
+            <img src="img/about-hall-800.jpg" alt="ممر داخل المسجد بأعمدة وقناطر مزخرفة" data-en-alt="A hallway inside the mosque, with carved columns and arches" width="800" height="1000" loading="lazy" decoding="async">
+          </picture>
         </div>
         <div class="about__badge">
           <b data-en="1998">١٩٩٨</b>
@@ -626,13 +626,13 @@ CONTACT = f"""
         </ul>
 
         <div class="card reveal" data-delay="1" style="margin-top:20px;padding:0;overflow:hidden">
-          <div style="position:relative;aspect-ratio:4/3;background:linear-gradient(150deg,#0D4030,#051E17);display:grid;place-items:center">
-            <div class="pattern-bg" style="opacity:.6"></div>
-            <div style="position:relative;text-align:center;color:#F7F3E7">
-              <span class="orn" style="display:inline-block;width:64px;height:64px;color:#E8CE84">{I['pin']}</span>
-              <p style="margin-top:10px;font-weight:600" data-en="Shibin El-Qanater, Qalyubia">شبين القناطر، القليوبية</p>
-              <a class="btn btn--light btn--sm" style="margin-top:12px" href="https://maps.google.com/?q=Shibin+El-Qanater+Qalyubia" target="_blank" rel="noopener"><span data-en="Open in maps">افتح في الخرائط</span>{I['arrow']}</a>
-            </div>
+          <picture class="map-photo">
+            <source type="image/webp" srcset="img/mosque-prayer-460.webp 460w, img/mosque-prayer-700.webp 700w, img/mosque-prayer-1000.webp 1000w" sizes="(max-width: 820px) 90vw, 520px">
+            <img src="img/mosque-prayer-800.jpg" alt="مصلّون داخل مسجد تاريخي في وقت الصلاة" data-en-alt="Worshippers inside a historic mosque at prayer time" width="800" height="600" loading="lazy" decoding="async">
+          </picture>
+          <div class="map-photo__cap">
+            <p data-en="Shibin El-Qanater, Qalyubia">شبين القناطر، القليوبية</p>
+            <a class="btn btn--light btn--sm" href="https://maps.google.com/?q=Shibin+El-Qanater+Qalyubia" target="_blank" rel="noopener"><span data-en="Open in maps">افتح في الخرائط</span>{I['arrow']}</a>
           </div>
         </div>
       </div>
