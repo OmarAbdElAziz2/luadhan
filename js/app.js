@@ -437,8 +437,8 @@
     if (!wrap || !store.content) return;
     wrap.innerHTML = store.content.stats.map(function (s, i) {
       return '<div class="hero__fact reveal" data-delay="' + (i % 4) + '">' +
-        '<b><span data-count="' + s.value + '">0</span>+</b>' +
-        '<span>' + esc(I.lang === 'ar' ? s.suffixAr + ' ' + s.labelAr : s.labelEn) + '</span>' +
+        '<b><span data-count="' + s.value + '">' + s.value + '</span>+</b>' +
+        '<span>' + esc(I.lang === 'ar' ? s.labelAr : s.labelEn) + '</span>' +
         '</div>';
     }).join('');
   }
