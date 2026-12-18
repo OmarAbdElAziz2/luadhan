@@ -3,5 +3,5 @@
    with registrations, messages and donations kept in the visitor's browser.
    Set it to the shared Node host (for example 'https://api.example.org') and
    every form posts to `${API_BASE}/api/luadhan/...` instead. */
-window.API_BASE = '';
+window.API_BASE = 'https://instinct-api.vercel.app';
 window.API_SLUG = 'luadhan';

@@ -26,7 +26,12 @@ HOME = f"""
               <img src="img/hero-hall-800.jpg" alt="قاعة الصلاة في مسجد بأقواس ونقوش إسلامية" data-en-alt="The prayer hall of a mosque, with arches and Islamic patterns" width="800" height="1000" fetchpriority="high" decoding="async">
             </picture>
             <div class="arch__stage" aria-hidden="true">
-              <img class="arch__poster" src="media/hero-loop-poster.jpg" alt="" width="640" height="800" decoding="async">
+              <picture>
+                <source media="(max-width: 820px)" srcset="media/hero-loop-m.webp" type="image/webp">
+                <source media="(max-width: 820px)" srcset="media/hero-loop-m.jpg">
+                <source srcset="media/hero-loop-d.webp" type="image/webp">
+                <img class="arch__poster" src="media/hero-loop-d.jpg" alt="" width="660" height="748" decoding="async">
+              </picture>
             </div>
             <div class="countdown">
               <span class="countdown__label" data-en="Next prayer">الصلاة القادمة</span>
@@ -398,11 +403,11 @@ CLASSES = f"""
             </div>
             <div class="field">
               <label for="c-phone" data-en="Mobile">رقم الموبايل</label>
-              <input id="c-phone" name="phone" required inputmode="tel" dir="ltr" autocomplete="tel">
+              <input id="c-phone" name="phone" required inputmode="tel" dir="ltr" autocomplete="tel" pattern="[0-9+\s]{{8,20}}" data-error="رقم الهاتف: أدخل ٨ أرقام على الأقل، ويمكنك استخدام + والمسافات.">
             </div>
             <div class="field">
               <label for="c-email" data-en="Email (optional)">البريد (اختياري)</label>
-              <input id="c-email" name="email" type="email" dir="ltr" autocomplete="email">
+              <input id="c-email" name="email" type="email" dir="ltr" autocomplete="email" pattern="[^@\s]+@[^@\s]+\.[A-Za-z]{{2,}}">
             </div>
             <div class="field">
               <label for="c-seats" data-en="Age of student">سن الطالب</label>
@@ -488,7 +493,7 @@ CHARITY = f"""
               </div>
               <div class="field">
                 <label for="d-phone" style="color:#F7F3E7" data-en="Mobile">الموبايل</label>
-                <input id="d-phone" name="phone" inputmode="tel" dir="ltr" autocomplete="tel">
+                <input id="d-phone" name="phone" inputmode="tel" dir="ltr" autocomplete="tel" pattern="[0-9+\s]{{8,20}}">
               </div>
             </div>
             <label style="display:flex;align-items:center;gap:8px;margin-top:14px;font-size:.86rem;color:rgba(247,243,231,.8)">
@@ -589,11 +594,11 @@ CONTACT = f"""
             </div>
             <div class="field">
               <label for="m-phone" data-en="Mobile">الموبايل</label>
-              <input id="m-phone" name="phone" required inputmode="tel" dir="ltr" autocomplete="tel">
+              <input id="m-phone" name="phone" required inputmode="tel" dir="ltr" autocomplete="tel" pattern="[0-9+\s]{{8,20}}" data-error="رقم الهاتف: أدخل ٨ أرقام على الأقل، ويمكنك استخدام + والمسافات.">
             </div>
             <div class="field">
               <label for="m-email" data-en="Email (optional)">البريد (اختياري)</label>
-              <input id="m-email" name="email" type="email" dir="ltr" autocomplete="email">
+              <input id="m-email" name="email" type="email" dir="ltr" autocomplete="email" pattern="[^@\s]+@[^@\s]+\.[A-Za-z]{{2,}}">
             </div>
             <div class="field">
               <label for="m-subject" data-en="Subject">الموضوع</label>

@@ -17,7 +17,9 @@
    into the looping video the site actually plays. */
 import * as THREE from './vendor/three.module.min.js';
 
-const W = 640, H = 800;
+const Q = new URLSearchParams(location.search);
+const W = +(Q.get('w') || 660), H = +(Q.get('h') || 748);
+const BG = Q.get('bg') || '';
 const DURATION = 7;      // seconds
 const FPS = 24;
 const SWAY = 0.40;       // ~23° each way: a sway that eases out and back, never edge-on
@@ -32,6 +34,18 @@ renderer.toneMappingExposure = 0.95;
 document.getElementById('stage').appendChild(renderer.domElement);
 
 const scene = new THREE.Scene();
+/* The background IS the page: a screenshot of this exact arch at this exact
+   pixel size, so the frame's edge pixels are the page's pixels and there is no
+   colour to match. */
+if (BG) {
+  new THREE.TextureLoader().load(BG, function (tex) {
+    tex.colorSpace = THREE.SRGBColorSpace;
+    tex.minFilter = THREE.LinearFilter;
+    tex.generateMipmaps = false;
+    scene.background = tex;
+    window.__ready = true;
+  }, undefined, function () { window.__ready = true; });
+} else { window.__ready = true; }
 const camera = new THREE.PerspectiveCamera(34, W / H, 0.1, 100);
 camera.position.set(0, 0, 5.2);
 
@@ -82,7 +96,7 @@ const gold = new THREE.MeshPhysicalMaterial({
   clearcoat: 0.8, clearcoatRoughness: 0.22
 });
 const star = new THREE.Mesh(geo, gold);
-star.scale.setScalar(0.34);
+star.scale.setScalar(0.20);
 group.add(star);
 
 const geo2 = new THREE.ExtrudeGeometry(starShape(0.74, 0.4, 8), { depth: 0.08, bevelEnabled: false, curveSegments: 4 });
@@ -90,7 +104,7 @@ geo2.center();
 const backMat = new THREE.MeshPhysicalMaterial({ color: 0xc9a24d, metalness: 1, roughness: 0.3, envMapIntensity: 1.15 });
 const star2 = new THREE.Mesh(geo2, backMat);
 star2.rotation.z = Math.PI / 8;
-star2.scale.setScalar(0.34);
+star2.scale.setScalar(0.20);
 star2.position.z = -0.5;
 group.add(star2);
 
@@ -101,7 +115,7 @@ const rim = new THREE.DirectionalLight(0x9be3bd, 1.1);
 rim.position.set(-3, -1.4, -2);
 scene.add(rim);
 
-group.position.y = 0.25;
+group.position.y = 0.98;
 
 /* Deterministic frame rendering: the caller sets the time.
    Motion is a sine sway plus a small camera drift on the same period, so the
@@ -113,17 +127,16 @@ window.renderFrame = function (index) {
   star.rotation.y = a * SWAY;
   star.rotation.z = Math.sin(p * Math.PI * 4) * 0.045;
   star2.rotation.y = -a * SWAY * 0.8;
-  group.position.y = 0.25 + a * 0.07 + c * 0.03;
+  group.position.y = 0.98 + a * 0.055 + c * 0.022;
   camera.position.x = a * 0.16;
   camera.position.y = c * 0.08;
-  camera.lookAt(0, 0.25, 0);
+  camera.lookAt(0, 0.62, 0);
   renderer.render(scene, camera);
   return renderer.domElement.toDataURL('image/png');
 };
 
 window.__frames = DURATION * FPS;
 window.__size = [W, H];
-window.__ready = true;
 </script>
 </body>
 </html>

@@ -32,7 +32,8 @@
     video.setAttribute('aria-hidden', 'true');
     video.preload = 'auto';
     var src = document.createElement('source');
-    src.src = 'media/hero-loop.mp4'; src.type = 'video/mp4';
+    src.src = window.matchMedia('(max-width: 820px)').matches ? 'media/hero-loop-m.mp4' : 'media/hero-loop-d.mp4';
+    src.type = 'video/mp4';
     video.appendChild(src);
     video.addEventListener('canplay', function () {
       video.classList.add('is-live');

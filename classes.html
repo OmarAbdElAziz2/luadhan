@@ -168,11 +168,11 @@
             </div>
             <div class="field">
               <label for="c-phone" data-en="Mobile">رقم الموبايل</label>
-              <input id="c-phone" name="phone" required inputmode="tel" dir="ltr" autocomplete="tel">
+              <input id="c-phone" name="phone" required inputmode="tel" dir="ltr" autocomplete="tel" pattern="[0-9+\s]{8,20}" data-error="رقم الهاتف: أدخل ٨ أرقام على الأقل، ويمكنك استخدام + والمسافات.">
             </div>
             <div class="field">
               <label for="c-email" data-en="Email (optional)">البريد (اختياري)</label>
-              <input id="c-email" name="email" type="email" dir="ltr" autocomplete="email">
+              <input id="c-email" name="email" type="email" dir="ltr" autocomplete="email" pattern="[^@\s]+@[^@\s]+\.[A-Za-z]{2,}">
             </div>
             <div class="field">
               <label for="c-seats" data-en="Age of student">سن الطالب</label>

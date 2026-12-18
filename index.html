@@ -134,7 +134,12 @@
               <img src="img/hero-hall-800.jpg" alt="قاعة الصلاة في مسجد بأقواس ونقوش إسلامية" data-en-alt="The prayer hall of a mosque, with arches and Islamic patterns" width="800" height="1000" fetchpriority="high" decoding="async">
             </picture>
             <div class="arch__stage" aria-hidden="true">
-              <img class="arch__poster" src="media/hero-loop-poster.jpg" alt="" width="640" height="800" decoding="async">
+              <picture>
+                <source media="(max-width: 820px)" srcset="media/hero-loop-m.webp" type="image/webp">
+                <source media="(max-width: 820px)" srcset="media/hero-loop-m.jpg">
+                <source srcset="media/hero-loop-d.webp" type="image/webp">
+                <img class="arch__poster" src="media/hero-loop-d.jpg" alt="" width="660" height="748" decoding="async">
+              </picture>
             </div>
             <div class="countdown">
               <span class="countdown__label" data-en="Next prayer">الصلاة القادمة</span>
