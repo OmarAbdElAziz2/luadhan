@@ -414,9 +414,9 @@
 
   var PROJECT_PHOTOS = { 'student-sponsor': 'students', 'hall-restore': 'about-hall', 'food-basket': 'food-basket' };
   var PROJECT_ALT = {
-    'student-sponsor': { ar: 'أطفال يقرأون كتبًا في حلقة تعليمية', en: 'Children reading books together in a study circle' },
-    'hall-restore': { ar: 'قاعة المسجد وأعمدتها قبل الترميم', en: 'The mosque hall and its columns' },
-    'food-basket': { ar: 'متطوعون يجهزون سلال الغذاء', en: 'Volunteers packing food baskets' }
+    'student-sponsor': { ar: 'طالب يقرأ القرآن في المسجد', en: 'A student reading the Qur’an in the mosque' },
+    'hall-restore': { ar: 'ممر داخل المسجد بأعمدته وقبابه', en: 'A colonnade inside the mosque' },
+    'food-basket': { ar: 'صناديق مواد غذائية أساسية معدة للتوزيع', en: 'Boxes of basic food staples packed for distribution' }
   };
 
   function renderProjects() {
