@@ -48,7 +48,6 @@ HOME = f"""
             <span class="prayers__date" data-prayer-date></span>
           </div>
           <div style="display:flex;align-items:center;gap:14px">
-            <span class="tag" data-live-note>نسخة تجريبية: البيانات في متصفحك</span>
             <a class="link-arrow" href="prayer.html"><span data-en="Full timetable">الجدول الكامل</span>{I['arrow']}</a>
           </div>
         </div>
