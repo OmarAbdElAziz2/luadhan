@@ -606,3 +606,28 @@ select { appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmln
   .trow { padding: 16px 14px; }
   .prog__meta span { font-size: .82rem; }
 }
+
+/* --- hero 3D stage --- */
+.arch__stage { position: absolute; inset: 1% 8% 44%; z-index: 1; }
+.arch__poster, .arch__stage video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; display: block;
+  -webkit-mask-image: radial-gradient(circle at 50% 46%, #000 46%, rgba(0,0,0,.55) 66%, transparent 82%);
+  mask-image: radial-gradient(circle at 50% 46%, #000 46%, rgba(0,0,0,.55) 66%, transparent 82%); }
+.arch__stage video { opacity: 0; transition: opacity .55s var(--ease); }
+.arch__stage video.is-live { opacity: 1; }
+
+/* --- phone legibility and targets (audited at 390x844 and 360x800) --- */
+@media (max-width: 620px) {
+  p, li, td, .lede, .card p, .prog p, .scholar p, .footer p, .info-list span, .project__stats { font-size: 16px; line-height: 1.7; }
+  .topbar__item a { min-height: 44px; }
+  .brand { min-height: 44px; }
+  .lang button { min-width: 44px; min-height: 44px; font-size: .82rem; }
+  .link-arrow { min-height: 44px; display: inline-flex; align-items: center; }
+  .footer a, .footer__bottom a { min-height: 44px; display: inline-flex; align-items: center; }
+  .footer ul { gap: 2px; }
+  .trow__name small { font-size: 13px; }
+  .ptile__name { font-size: .78rem; }
+  .prog__meta span { font-size: 14px; }
+  .crumbs { font-size: 13px; }
+}
+.modal__close { width: 44px; height: 44px; }
+@media (max-width: 620px) { .nav a { min-height: 46px; min-width: 46px; display: inline-flex; align-items: center; justify-content: center; padding-inline: 16px; } .form-note, .modal .form-note { font-size: 16px; } .modal__close { width: 46px; height: 46px; } }

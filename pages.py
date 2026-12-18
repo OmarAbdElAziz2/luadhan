@@ -25,7 +25,9 @@ HOME = f"""
               <source type="image/webp" srcset="img/hero-hall-700.webp 700w, img/hero-hall-1100.webp 1100w, img/hero-hall-1600.webp 1600w" sizes="(max-width: 620px) 86vw, 380px">
               <img src="img/hero-hall-800.jpg" alt="قاعة الصلاة في مسجد بأقواس ونقوش إسلامية" data-en-alt="The prayer hall of a mosque, with arches and Islamic patterns" width="800" height="1000" fetchpriority="high" decoding="async">
             </picture>
-            <span class="arch__orn" aria-hidden="true">{I['khatim']}</span>
+            <div class="arch__stage" aria-hidden="true">
+              <img class="arch__poster" src="media/hero-loop-poster.jpg" alt="" width="640" height="800" decoding="async">
+            </div>
             <div class="countdown">
               <span class="countdown__label" data-en="Next prayer">الصلاة القادمة</span>
               <span class="countdown__value" data-next-countdown>--:--:--</span>
